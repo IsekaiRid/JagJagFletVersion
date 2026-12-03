@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+data/track.jsonl
+data/crash.log
+data/weather_cache.json

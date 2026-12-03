@@ -1,0 +1,6 @@
+flet==1.1.4
+flet-map==1.1.4
+flet-geolocator==1.1.4
+flet-notifications==1.1.4
+certifi
+pytest

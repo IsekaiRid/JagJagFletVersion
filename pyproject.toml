@@ -1,0 +1,33 @@
+[project]
+name = "jagjag"
+version = "0.1.0"
+description = "JAGJAG - Health & Fitness Tracker"
+requires-python = ">=3.10"
+dependencies = [
+    "flet==1.1.4",
+    "flet-map==1.1.4",
+    "flet-geolocator==1.1.4",
+    "flet-notifications==1.1.4",
+    "certifi",
+]
+
+[tool.flet]
+org = "org.isekairid"
+product = "JAGJAG"
+company = "IsekaiRid"
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.android]
+target_arch = ["arm64-v8a"]
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
+"android.permission.ACCESS_FINE_LOCATION" = true
+"android.permission.ACCESS_COARSE_LOCATION" = true
+"android.permission.FOREGROUND_SERVICE" = true
+"android.permission.FOREGROUND_SERVICE_LOCATION" = true
+"android.permission.POST_NOTIFICATIONS" = true
+"android.permission.WAKE_LOCK" = true
+"android.permission.SCHEDULE_EXACT_ALARM" = true
